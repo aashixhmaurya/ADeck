@@ -6,9 +6,10 @@ you can make a few profiles switch themes and pick a sleep screen. the active se
 
 there is also a hosted web page for people who do not have the board. they can press try anyway and look around. the real pad still needs the uno on usb.
 
-## heres the demo
+## here is the demo
+[youtube link](https://youtu.be/hYH821wEFZI)
 
-https://youtu.be/hYH821wEFZI
+![adeck-demo](docs/screenshots/dashboard.png)
 
 ## install
 
@@ -30,58 +31,56 @@ https://youtu.be/hYH821wEFZI
 - set the label you want on the screen and a color if you like
 - press save so the board gets the new layout
 - tap that key on the tft and the pc runs it
-- tft theme is only the board background. space has slow stars cat walks the gaps around the keys and bee flies then sits on an icon
-- appearance is only the web page colors not the tft
-- sleep is on the settings page. pick how long to wait then black screen or a custom image
-- if you open the hosted site and see service is not running press try anyway to explore the ui
 
 ## tft themes
 
-- space is the default. dark screen with drifting stars behind the keys
-- cat is a small cat that walks the empty space around the keys
-- bee is a honeybee that flies around then lands on top of an app icon
-- pick the theme on the dashboard then apply and save so the board uses it
+### space
+the default background is space. dark screen with drifting stars behind the keys.
+![Space Theme](docs/screenshots/space.png)
+
+### cat
+a small pixel cat that walks the empty gaps around the keys.
+![Cat Theme](docs/screenshots/cat.png)
+
+### bee
+a honeybee flies around the screen and lands on top of your selected app icon.
+![Bee Theme](docs/screenshots/bee.png)
 
 ## appearance
 
-- this only changes the web app look. the tft stays on the theme you picked above
-- there are four looks classic red and red code cactus and oled
-- classic is the normal adeck colors
-- red and red is dark panels with red accents
-- code cactus is cream page with rose selection
-- oled is pure black and dark blue and it stays dark
-- the idea for these web looks came from the hackatime website
+this section changes the web app colors only, not the screen itself.
+- classic (normal adeck colors)
+- red and red (dark panels with red accents)
+- code cactus (cream page with rose selection)
+- oled (pure black and dark blue)
 
 ## sleep
 
-- the tft goes to sleep after you leave it alone. you can pick 30 seconds 1 minute 5 minutes or never
-- touch anywhere on the screen to wake it
-- black screen is the default. the display just goes black
-- custom image lets you add a png or jpg. it is resized small and shown when the pad sleeps
-- save settings after you pick the image so the board has it
+- the tft goes to sleep after you leave it alone. pick 30 seconds, 1 minute, 5 minutes or never.
+- touch anywhere on the screen to wake it up.
+- black screen is the default mode.
+- custom image lets you upload a png or jpg to display while it sleeps.
 
 ## hardware used
 
 - windows 10 or 11
 - arduino uno r4 wifi
 - 2.4 inch ili9341 tft with resistive touch
-- a data usb cable not a charge only one
+- a data usb cable (not a charge-only one)
 
 ## features
 
-- six keys in a 3 by 2 layout
-- more than one profile saved on the pc
-- windows apps are fetched automatically so you can drop them on a slot
-- git status add commit push and pull can sit on a key and run from a tap
-- any other command you type also works
-- labels colors and icons sync to the tft over usb
-- tft background colour is customizable so you can pick whatever you want
-- three tft themes space cat and bee
-- four web appearances classic red and red code cactus and oled
-- sleep timeout with black screen or a custom image
-- rotate the display if you want
-- local web app no internet needed
-- hosted page so others can look without a board
-- settings stay in appdata not in the repo
-- board config stays in eeprom after restart
+- **six keys** in a 3 by 2 layout
+- multiple profiles saved locally
+- automatically detects installed apps on your windows pc
+- supports git commands (status, add, commit, push, pull) directly from the screen
+- labels, colors, and icons sync instantly over usb
+- three tft themes and four web appearances
+- sleep timeout with custom image support
+- rotate display support
+- hosted page so others can view it without the board
 
+## Ai Disclosure
+i used a little ai help for pixel alignment and improving touch response during development
+
+- btw i journaled and devlogged this project properly on stardance, though it got rejected there since i shipped it as a hardware project: https://stardance.hackclub.com/projects/25723
