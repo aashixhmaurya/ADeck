@@ -1,86 +1,85 @@
 # adeck
 
-a local stream deck for the desk but it is an arduino uno r4 wifi with a 2.4 inch ili9341 touch screen. you set six keys in a web app on your pc then the board shows them and when you tap a key the pc runs that app or command.
+a local deck which is actualy an arduino uno r4 wifi with 2.4 ili9341 touch dispaly displays six keys which you defne using a web interface on your pc pressing any key causes the pc to excute the relevant app or command sevral different decks can be defined each with there own  theme and sleep display the curently selected deck is stored on the board (in eeprom) and reloded following disconecton and or restart
 
-you can make a few profiles switch themes and pick a sleep screen. the active setup is saved on the board in eeprom so it comes back after unplug or reset.
+for those without a board there is also a web site where they can click try anyway to explroe however and the real board still requries connection to the uno via usb
 
-there is also a hosted web page for people who do not have the board. they can press try anyway and look around. the real pad still needs the uno on usb.
-
-## here is the demo
-[youtube link](https://youtu.be/hYH821wEFZI)
+## demo
+see here:
+[youtube video](https://youtu.be/hYH821wEFZI)
 
 ![adeck-demo](docs/screenshots/dashboard.png)
 
 ## install
 
-- download the zip and extract the folder to somewhere easy like the desktop
-- open the extracted folder you should see setup adeck.bat and start adeck.bat
-- plug in the uno r4 wifi with a data usb cable and close arduino serial monitor if it is open
-- double click setup adeck.bat and wait until it says adeck is ready
-- setup makes the python stuff flashes the board if needed and puts an adeck icon on the desktop
-- after that just open the adeck desktop icon or start adeck.bat you do not run setup every time
-- if something fails open adeck-control.bat and pick check system or install / repair
+- download and expand a folder to a convinent location (for example, your desktop) then open that folder – you will see two files caled setup adeck.bat and start adeck.bat
+- plug in your uno r4 wifi using a data usb cable and, if opend, close the arduino serail port
+- double-click on setup adeck.bat and wait for the mesage adeck is ready to appear
+- this creates (or updates) the relevent python components and places an adeck icon on your desktop subseqent uses simply involve opening the adeck icon (or running start adeck.bat) you do not need to run setup adeck.bat again
+- if problms occur then open adeck-control.bat and select either check system or install repair
 
-## how to use
+## using
 
-- after install the web app opens at http://127.0.0.1:8765
-- pick a profile on the left then click the slot you want to fill. there are six slots top left is 1 then across and down
-- the app list is fetched from this windows pc so installed apps show up on their own. click add and pick one
-- you can also type a command yourself like notepad or explorer or git status
-- git commands work the same way. put git status git add git commit git push or git pull on a slot then tap that key on the tft
-- set the label you want on the screen and a color if you like
-- press save so the board gets the new layout
-- tap that key on the tft and the pc runs it
+- folowing installation, a web interface opens at http://127.0.0.1:8765
+- select a deck from the left hand side and click on one of six postions – top-left is position 1 and then continues acros and down
+- apps recognised on your pc will apear and you can then click ‘add’to select an app
+- alternativly you can enter comands such as notepad, explorer and git status
+- git commands can also be used enter git status, git add, git commit and git push and  it pull onto one of the postions and then click on that position  on the tft to excute
+- define both text and (optional) colour for that key
+- click save to send the updated infomation to the board
+- click on that key on the tft to excute it on your pc
+
+## features
+
+- six keys (in 3×2 format)
+- multple decks
+- automatic recogniton of apps instaled on your windows pc
+- git commands (status, add, commit, push and pull) can be used from the tft
+- key text, colours and icons are instntly updated via usb
+- three tft themes and four web interface styles
+- sleep  mode (with custom image opton)
+- suport for rotating the display
+- web site to allow others to view (without posessing a board)
+
+## looks
+
+only the web interface is afected by these options – the actual dispaly remains unafected
+- classic – standrd adeck colours
+- red and red – dark backgounds with red highlites
+- code cactus – cream backgound with rose-colord selections
+- oled – black and dark blue
 
 ## tft themes
 
 ### space
-the default background is space. dark screen with drifting stars behind the keys.
-![Space Theme](docs/screenshots/space.png)
+defalt theme – a dark backgound with moving stars behind the keys
+![space theme](docs/screenshots/space.png)
 
 ### cat
-a small pixel cat that walks the empty gaps around the keys.
-![Cat Theme](docs/screenshots/cat.png)
+a small cat moves arond the areas betwen the keys
+![cat theme](docs/screenshots/cat.png)
 
 ### bee
-a honeybee flies around the screen and lands on top of your selected app icon.
-![Bee Theme](docs/screenshots/bee.png)
+a honey bee flies around and perchs on your chosn app icon
+![bee theme](docs/screenshots/bee.png)
 
-## appearance
-
-this section changes the web app colors only, not the screen itself.
-- classic (normal adeck colors)
-- red and red (dark panels with red accents)
-- code cactus (cream page with rose selection)
-- oled (pure black and dark blue)
 
 ## sleep
 
-- the tft goes to sleep after you leave it alone. pick 30 seconds, 1 minute, 5 minutes or never.
-- touch anywhere on the screen to wake it up.
-- black screen is the default mode.
-- custom image lets you upload a png or jpg to display while it sleeps.
+- the tft enters sleep mode when you stop interracting with it options are 30 seconds, 1 minute, 5 minutes and never
+- to re-awaken it, simply touch any part of the tft
+- by defult a black screen is shown
+- custom image alows you to upload both .png and .jpg images to be shown when in sleep mode
 
-## hardware used
+## hardware
 
-- windows 10 or 11
+- windows 10/11
 - arduino uno r4 wifi
-- 2.4 inch ili9341 tft with resistive touch
-- a data usb cable (not a charge-only one)
+- 2.4” ili9341 touch tft
+- data usb cable(not just a charing cable)
 
-## features
+## ai disclosure
 
-- **six keys** in a 3 by 2 layout
-- multiple profiles saved locally
-- automatically detects installed apps on your windows pc
-- supports git commands (status, add, commit, push, pull) directly from the screen
-- labels, colors, and icons sync instantly over usb
-- three tft themes and four web appearances
-- sleep timeout with custom image support
-- rotate display support
-- hosted page so others can view it without the board
-
-## Ai Disclosure
 i used a little ai help for pixel alignment and improving touch response during development
 
 - btw i journaled and devlogged this project properly on stardance, though it got rejected there since i shipped it as a hardware project: https://stardance.hackclub.com/projects/25723
