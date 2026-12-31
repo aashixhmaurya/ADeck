@@ -4,6 +4,13 @@ a local deck which is actualy an arduino uno r4 wifi with 2.4 ili9341 touch disp
 
 for those without a board there is also a web site where they can click try anyway to explroe however and the real board still requries connection to the uno via usb
 
+##and yeahh
+no external wiring needed the tft shield mounts directly on top of the arduino headers with zero jumper wires and connects to your pc over a data usb cable
+
+components, prices and buying links are in [`bom.csv`](bom.csv)
+
+
+
 ## demo
 see here:
 [youtube video](https://youtu.be/hYH821wEFZI)
